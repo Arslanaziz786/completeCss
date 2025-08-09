@@ -1,0 +1,26 @@
+.first{
+    border: 5px solid black;
+    width: 20%;
+    padding-left: 20px;
+}
+#one{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    border-radius: 50%;
+    margin-bottom: 5px;
+}
+#two{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    border-radius: 50%;
+    margin-top: 5px;
+}
+#three{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border-radius: 50%;
+    margin-top: 5px;
+}

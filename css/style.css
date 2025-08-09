@@ -1,0 +1,88 @@
+/* class ko . */
+/* id ko # */
+/* overall * */
+/* line height is used for line spacing  */
+/* text-transform conversion of text into lowercase or upper,capitalize, */
+/* display none means no space is reserved but in visibility space is reserved  */
+/* color property are used for foreground samny wali */
+
+ /* h1{
+    
+    color: aqua;
+     text-align: center;
+    text-decoration:  red  wavy underline;
+    
+}
+.p{
+    color: aquamarine;
+    background-color: chocolate;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+
+}
+#one{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+div{
+    display: inline-block; 
+    height: 100px;
+    width: 100px;
+    text-align: center; 
+    
+}
+.one{
+    background-color: blue;
+    position: static;
+    /* no top right bottom left work  */
+   /* top: 50px;
+    background-image: url(./istockphoto-108226626-1024x1024.jpg);
+    background-size: cover;
+
+    
+}
+.two{
+    background-color: blueviolet;
+    /* display: none; */
+    /* visibility: hidden; */
+    /*position: relative;
+    top: 30px;
+}
+.three{
+    background-color: brown;
+    position: absolute;
+     
+} */
+/* .navbar{
+    display:flex ;
+    /* justify-content: space-between; 
+    justify-content: space-around;
+} */
+div{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    /* transition-duration: 2s;
+    transition-property: all;
+    transition-timing-function:steps(3);
+    transition-delay: 1s; */
+    transition: all 5s  ease-in-out 1s;
+    /* transform: rotate(30deg); */
+    /* transform: scale(2) */
+    position: absolute;
+    top: 200px;
+    left: 200px;
+    
+}
+div:hover{
+    background-color: aqua;
+    border: 2px solid black;
+    /* transform: translate(200px); */
+/* transform: translatey(-200px);    */
+/* transform: translate(200px, 200px); */
+transform: skew(50deg);
+    font-size: 30px;
+    
+}
+div:active{
+    background-color: brown;
+}
